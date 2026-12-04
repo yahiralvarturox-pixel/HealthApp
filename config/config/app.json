@@ -1,0 +1,9 @@
+{
+  "appName": "HealthApp",
+  "version": "1.0.0",
+  "description": "Aplicación móvil médica",
+  "modules": [
+    "login",
+    "patient-registration"
+  ]
+}
